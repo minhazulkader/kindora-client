@@ -28,7 +28,7 @@ export default function CreateEvent() {
     };
 
     try {
-      const response = await fetch("https://kindora-server.onrender.com/api/events", {
+      const response = await fetch("https://kindora-server-57a4.onrender.com/api/events", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(event),

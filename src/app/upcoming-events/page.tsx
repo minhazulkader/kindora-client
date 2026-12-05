@@ -14,7 +14,7 @@ interface Event {
 async function getEvents(): Promise<Event[]> {
   try {
     const response = await fetch(
-      "https://kindora-server.onrender.com/api/events",
+      "https://kindora-server-57a4.onrender.com/api/events",
       { cache: "no-store" }
     );
 

@@ -21,7 +21,7 @@ export default function EventDetailsPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch(`http://localhost:5000/api/events/${id}`)
+    fetch(`https://kindora-server.onrender.com/api/events/${id}`)
       .then((res) => {
         if (!res.ok) throw new Error("Event not found");
         return res.json();
